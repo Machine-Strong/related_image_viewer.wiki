@@ -8,25 +8,25 @@ If you are adding the component to an app page, you can publish an event passing
     `@wire(MessageContext)`\
     `messageContext;`
 
-    `subscription = null;`
+    subscription = null;
 
-    `connectedCallback(){`
-        `this.subscribeToMessageChannel();`
-    `}`
+    connectedCallback(){
+        this.subscribeToMessageChannel();
+    }
 
-    `subscribeToMessageChannel(){`
-        `this.subscription = subscribe(`
-            `this.messageContext,`
-            `GUID_GENERATED_CHANNEL,`
-            `(message) => this.handleMessage(message)`
-        `);`
-    `}`
+    subscribeToMessageChannel(){
+        this.subscription = subscribe(
+            this.messageContext,
+            GUID_GENERATED_CHANNEL,
+            (message) => this.handleMessage(message)
+        );
+    }
 
-    `handleMessage(message){`
-        `let guid = message.guid;`
-        `// YOUR AWESOME LOGIC HERE`
-    `}`
-`}`
+    handleMessage(message){
+        let guid = message.guid;
+        // YOUR AWESOME LOGIC HERE
+    }
+}
 
 You can publish the event using methods from the managed package.\
 `MS_RIV.RIVEventServices.publishEvent(recordId);`\

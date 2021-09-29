@@ -14,10 +14,6 @@ If you are adding the component to an app page, you can publish an event passing
         `this.subscribeToMessageChannel();`
     `}`
 
-You can publish the event using methods from the managed package.
-`MS_RIV.RIVEventServices.publishEvent(recordId);`
-`MS_RIV.RIVEventServices.publishEvent(recordId, guid);`
-
     `subscribeToMessageChannel(){`
         `this.subscription = subscribe(`
             `this.messageContext,`
@@ -31,3 +27,7 @@ You can publish the event using methods from the managed package.
         `// YOUR AWESOME LOGIC HERE`
     `}`
 `}`
+
+You can publish the event using methods from the managed package.\
+`MS_RIV.RIVEventServices.publishEvent(recordId);`\
+`MS_RIV.RIVEventServices.publishEvent(recordId, guid);`

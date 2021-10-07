@@ -1,5 +1,5 @@
 # A Quick Intro
-Hello! The Related Image Viewer application was built to address the desire to view images (stored as files) related to a record. The component does not discriminate by object type. You can pass it any record Id and it will retrieve any images that are related to the record and display them. There are also a number of ways you can configure the application within your org. This is discussed in the Configuring the Application page of the wiki.
+Hello! The Related Image Viewer application was built to address the desire to view images (stored as files) related to a record. The component does not discriminate by object type. You can pass it any record Id and it will retrieve any images that are related to the record and display them.
 
 # How Do I Make This Available to my Users?
 That's easy! If you'd like to allow a user to use this app, there is a permission set included in the package that has everything they'll need! Please add the Related Image Viewer User permission set to their list of permission sets, and they should be good to go!

@@ -1,4 +1,4 @@
-If you are adding the component to an app page, you can publish an event passing the record Id (and a guid if your focus level is "By Instance"). To publish the event, you can use a method from the package.
+If you are adding the component to an app page, you can publish an event passing the record Id (and a GUID if your focus level is "By Instance"). To publish the event, you can use a method from the package.
 
 `MS_RIV.RIVEventServices.publishEvent(String recordId);`\
 `MS_RIV.RIVEventServices.publishEvent(String recordId, String guid);`

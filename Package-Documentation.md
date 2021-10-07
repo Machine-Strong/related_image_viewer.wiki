@@ -1,10 +1,32 @@
-## A Quick Intro
+# A Quick Intro
 Hello! The Related Image Viewer application was built to address the desire to view images (stored as files) related to a record. The component does not discriminate by object type. You can pass it any record Id and it will retrieve any images that are related to the record and display them. There are also a number of ways you can configure the application within your org. This is discussed in the Configuring the Application page of the wiki.
 
-## Configuring the Application
-Configuring
+# Configuring the Application
+We made it easy for the Related Image Viewer to be customized to meet the needs of your org!
 
-## Using the Application with Other Solutions
+## Org-Wide Configurations
+In order to set org-wide configurations, all you need to do is open the RIV Configuration Wizard app page! There, you will find a wizard that will guide you through the configuration process. There are 3 org-wide configurations that you will see when you get there.
+1. Focus Level
+2. Save Image Configuration
+3. Trigger Event on Record Page Load
+
+### Focus Level
+The focus level determines when the component will be updated if it is sitting on an app page. There are three focus levels from which you can select.
+1. **Open**\
+When you set the focus level to Open, any time the Related Image Viewer event is propagated, all components will be updated. To expand on that, even if a different user is using the related image viewer and triggers the event, your component will be updated too. While this is an option, we don't typically suggest setting this configuration.
+2. **By User**\
+When you set the focus level to By User, if the event was propagated by the current user, any components that user has open will be updated. This allows you to ensure that the user has control over what images are displayed.
+3. **By Instance**\
+When you set the focus level to By Instance, if the event was propagated by the page from which the component was generated, the component will be updated. What this means is that, if you clicked the pop-out button on page A, the new related image viewer app page opens in page B. If the event is generated from the component on page A, the image on page B will update. However, if you had another related image viewer instance on page C, and you generate the event from there, page B will not be updated. This configuration level is the most exclusive and allows only for tight coupling between two pages.
+
+### Save Image Configuration
+This configuration is pretty straight-forward. The Related Image Viewer has the ability to save the image configuration (zoom, rotation, brightness, and contrast). If you select this checkbox as true, the Related Image Viewer will do just that, and save all configuration changes. If this checkbox is not selected, each time the image is loaded in the component, it will start at the default configuration.
+
+### Trigger Event on Record Page Load
+**THIS CONFIGURATION IS ONLY AVAILABLE IF THE FOCUS LEVEL IS BY USER**\
+The Related Image Viewer component can be added to record pages. If this checkbox is set to true, any time a record (for which the Related Image Viewer is on the record page) is loaded, the event will be propagated to update any instances of the Related Image Viewer that the current user has open. If this is set to false, this will not happen.
+
+# Using the Application with Other Solutions
 As is mentioned above, the Related Image Viewer lwc is available for app pages, so it can be included with other custom solutions built within your org! If you are adding the component to an app page as part of another application, you can publish an event passing the record Id (and a GUID if your focus level is "By Instance") to update the image in the popped out tab with the Related Image Viewer app page on it. To publish the event, you can use the method defined below from the package.
 
 `MS_RIV.RIVEventServices.publishEvent(String recordId);`\

@@ -1,6 +1,9 @@
 # A Quick Intro
 Hello! The Related Image Viewer application was built to address the desire to view images (stored as files) related to a record. The component does not discriminate by object type. You can pass it any record Id and it will retrieve any images that are related to the record and display them.
 
+# What Files Can be Viewed?
+Currently jpg, png, and jpeg files are supported by the Related Image Viewer. Think we should support more file types? Let us know and we can look into it!
+
 # How Do I Make This Available to my Users?
 That's easy! If you'd like to allow a user to use this app, there is a permission set included in the package that has everything they'll need! Please add the Related Image Viewer User permission set to their list of permission sets, and they should be good to go!
 

@@ -1,14 +1,14 @@
 # A Quick Intro
 Hello! The Related Image Viewer application was built to address the desire to view images (stored as files) related to a record. The component does not discriminate by object type. You can pass it any record Id and it will retrieve any images that are related to the record and display them. There are also a number of ways you can configure the application within your org. This is discussed in the Configuring the Application page of the wiki.
 
-# Configuring the Application
+# How Do I Make This Available to my Users?
+That's easy! If you'd like to allow a user to use this app, there is a permission set included in the package that has everything they'll need! Please add the Related Image Viewer User permission set to their list of permission sets, and they should be good to go!
+
+# Configuration
 We made it easy for the Related Image Viewer to be customized to meet the needs of your org!
 
 ## Org-Wide Configurations
-In order to set org-wide configurations, all you need to do is open the RIV Configuration Wizard app page! There, you will find a wizard that will guide you through the configuration process. There are 3 org-wide configurations that you will see when you get there.
-1. Focus Level
-2. Save Image Configuration
-3. Trigger Event on Record Page Load
+In order to set org-wide configurations, you will need to be either a system administrator, or you will need to have the Related Image Viewer Admin permission set all you need to do is open the RIV Configuration Wizard app page! There, you will find a wizard that will guide you through the configuration process. There are 3 org-wide configurations that you will see when you get there.
 
 ### Focus Level
 The focus level determines when the component will be updated if it is sitting on an app page. There are three focus levels from which you can select.
@@ -25,6 +25,9 @@ This configuration is pretty straight-forward. The Related Image Viewer has the 
 ### Trigger Event on Record Page Load
 **THIS CONFIGURATION IS ONLY AVAILABLE IF THE FOCUS LEVEL IS BY USER**\
 The Related Image Viewer component can be added to record pages. If this checkbox is set to true, any time a record (for which the Related Image Viewer is on the record page) is loaded, the event will be propagated to update any instances of the Related Image Viewer that the current user has open. If this is set to false, this will not happen.
+
+## Configuration on App Pages
+The component is available for app pages, so you can include it with your own custom solutions! When adding it to an app page, you have the ability to enable adjustment of zoom, rotation, contrast, brightness, and pop-out functionality.
 
 # Using the Application with Other Solutions
 As is mentioned above, the Related Image Viewer lwc is available for app pages, so it can be included with other custom solutions built within your org! If you are adding the component to an app page as part of another application, you can publish an event passing the record Id (and a GUID if your focus level is "By Instance") to update the image in the popped out tab with the Related Image Viewer app page on it. To publish the event, you can use the method defined below from the package.
